@@ -26,7 +26,18 @@ import basic.zKernel.KernelPropertyZZZ;
 /**Ziel ist es die Konfiguration für die Batch - Dateien zu bearbeiten.
  * Datei: bat.sync.RepositoryTool/<Name des Repositories>_paths.cfg
  * 
+ * 0) Ausgangslage, die Datei exa_von_cust-zusätzliche-dateien.txt.
+ *    Sie enthält die Dateien, die es von Projekt zu Repo 
+ *    oder von Repo zu Porjekt zu übertragen gilt.
+ * 
  * a) Neue Einträge - sprich Dateien - hinzufügen.
+ *    Macht SyncConfigMain_appendFile.java
+ *    
+ *    Danach kann man dort heraus Einträge löschen, duplizieren, etc., 
+ *    denn es gibt ja b)
+ *    
+ * b) In der HIS_QISSERVER_FGL_paths.cfg für eine fortlaufende Nummerierung sorgen
+ *    macht SyncConfigMain_updateKeys.java
  * 
  * 
  * @author fl86kyvo

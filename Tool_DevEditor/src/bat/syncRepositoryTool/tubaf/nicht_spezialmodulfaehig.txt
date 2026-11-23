@@ -153,6 +153,11 @@ qisserver/WEB-INF/templates/dbinterface/hisinone/lsf/nutzerStudentTUBAF.vm
 qisserver/WEB-INF/templates/dbinterface/hisinone/accountStudentTUBAF-sync.vm
 qisserver/WEB-INF/templates/dbinterface/sospos/account_tubaf.vm
 
+qisserver/WEB-INF/templates/dbinterface/sospos/sospos-pordPrePO4TUBAF.vm
+qisserver/WEB-INF/templates/dbinterface/sospos/sospos-pord3FallgruppeA4TUBAF.vm
+qisserver/WEB-INF/templates/dbinterface/sospos/sospos-duplicate_unitPrePO4TUBAF.vm
+
+
 ROOT/HISinOne/images/images_tubaf/banner_silhouette_b.jpg
 qisserver/WEB-INF/conf/cs/sys/portalConfig/portletConfig-HS.xml #fuer hochschuleigene Portlets
 qisserver/pages/cs/sys/portal/uni/portlets.xhtml #fuer hochschuleigene Portlets
