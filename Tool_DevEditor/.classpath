@@ -27,6 +27,5 @@
 	<classpathentry combineaccessrules="false" kind="src" path="/JAZKernelUI"/>
 	<classpathentry combineaccessrules="false" kind="src" path="/JAZLanguageMarkup"/>
 	<classpathentry combineaccessrules="false" kind="src" path="/JAZModuleExternal"/>
-	<classpathentry combineaccessrules="false" kind="src" path="/JAZWin32"/>
 	<classpathentry kind="output" path="target/classes"/>
 </classpath>
