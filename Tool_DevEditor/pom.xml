@@ -14,14 +14,18 @@
           <target>1.7</target>
         </configuration>
       </plugin>
-      
-      <!-- Source: https://mvnrepository.com/artifact/net.sf.jacob-project/jacob -->
+    </plugins>
+  </build>
+  
+   <dependencies>
+  
+	<!-- Source: https://mvnrepository.com/artifact/net.sf.jacob-project/jacob -->
 	<dependency>
 	    <groupId>net.sf.jacob-project</groupId>
 	    <artifactId>jacob</artifactId>
-	    <version>1.21</version>
+	    <version>1.14.3</version>
 	    <scope>compile</scope>
 	</dependency>
-    </plugins>
-  </build>
+  
+  </dependencies>
 </project>

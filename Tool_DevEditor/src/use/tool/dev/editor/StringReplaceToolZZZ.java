@@ -38,7 +38,7 @@ public class StringReplaceToolZZZ {
 			        }
 			        final String sReplacement = sReplacementIn;  
 			        
-			        String sToFind = args[2];
+			        final String sToFind = args[2];
 			        
 	
 			        Path inputPath = Paths.get(args[0]);
